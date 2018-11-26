@@ -1,3 +1,6 @@
+# Dokumentation
+
+Jede Variable, die verwendet wird, wird im Variablendokument eingetragen. Keine Variable darf doppelt Verwendet werden. (Außnahme kleiner Gültigkeitsbereich wie (`for int i=0;i<10;i++`)
 # Pins am Arduino
 
 werden mit #define PINSinnvollerName definiert
@@ -6,7 +9,7 @@ Beispiel:   #define PINUltraschallLinks 1
 
 # Variablen
 
-werden mit Aussagekräftigen Namen definiert. Dabei wird alles zusammengeschrieben und zur Unterscheidung Großbuchstaben verwendet. 
+werden mit aussagekräftigen Namen definiert. Dabei wird alles zusammengeschrieben und zur besseren Lesbarkeit Großbuchstaben verwendet. 
 
 Beispiele:
 * AbstandLinkerSensor
