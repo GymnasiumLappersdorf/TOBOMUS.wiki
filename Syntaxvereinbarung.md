@@ -1,6 +1,6 @@
 # Dokumentation
 
-Jede Variable, die verwendet wird, wird im Variablendokument eingetragen. Keine Variable darf doppelt Verwendet werden. (Außnahme kleiner Gültigkeitsbereich wie (`for int i=0;i<10;i++`)
+Jede Variable, die verwendet wird, wird im Variablendokument eingetragen. Keine Variable darf doppelt verwendet werden. (Außnahme kleiner Gültigkeitsbereich wie (`for int i=0;i<10;i++`)
 # Pins am Arduino
 
 werden mit #define PINSinnvollerName definiert
