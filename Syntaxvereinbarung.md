@@ -1,7 +1,15 @@
 # Pins am Arduino
 
-werden mit const int PINSinnvollerName definiert
+werden mit #define PINSinnvollerName definiert
 
-Beispiel:   const int PINUltraschallLinks = 1;
+Beispiel:   #define PINUltraschallLinks 1
 
-https://de.wikipedia.org/wiki/Reddick-Namenskonvention
+# Variablen
+
+werden mit Aussagekräftigen Namen definiert. Dabei wird alles zusammengeschrieben und zur Unterscheidung Großbuchstaben verwendet. 
+
+Beispiele:
+* AbstandLinkerSensor
+* GeschwindigkeitLinkerMotor
+* BlinkGeschwindigkeitFrontLed
+* StatusObererSchalter
